@@ -10,8 +10,8 @@ export default function App() {
     return (
         <div className="min-h-screen bg-white dark:bg-gray-900 scroll-smooth transition-colors duration-300">
             <Header />
-            <Hero />
             <StabilityNotice />
+            <Hero />
             <CodeExample />
             <Features />
             <GetStarted />
