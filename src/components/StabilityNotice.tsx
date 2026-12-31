@@ -26,7 +26,7 @@ export function StabilityNotice() {
                                 Release notes
                             </a>
                             <a
-                                href="https://logandevine.com/posts/zirco-1.0-saying-goodbye/"
+                                href="https://logandevine.com/posts/zirco-1-0-saying-goodbye/"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="underline underline-offset-4 hover:text-black dark:hover:text-white"
